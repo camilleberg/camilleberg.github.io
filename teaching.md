@@ -13,7 +13,7 @@ layout: teaching
   <div class="course-name">
     <h2>Econ 200: Introduction to Microeconomics</h2>
   </div>
-  <div class="main-professor">Professor Melissa Sibley / Professor Yael Midnight</div>
+  <div class="main-professor">Professor Melissa Knox / Professor Yael Midnight</div>
   <div class="mini-header">Course description</div>
   <div class="course-description">
     Analysis of markets: consumer demand, production, exchange, the price system, resource allocation, government intervention.

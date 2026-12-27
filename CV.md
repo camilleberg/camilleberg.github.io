@@ -54,7 +54,7 @@ permalink: /cv/
       <div class="resume-entry-header">
         <span class="resume-entry-title">Primary Fields: Development and Econometrics</span>
       </div>
-      <div class="resume-entry-subtitle">Interests: Labor, Gender, Casual Inference, Modeling
+      <div class="resume-entry-subtitle">Interests: Labor, Education, Gender, Casual Inference, Modeling
       </div>
     </div>
 
